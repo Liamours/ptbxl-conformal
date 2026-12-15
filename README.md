@@ -7,7 +7,7 @@ Kode eksperimen klasifikasi superclass PTB-XL dengan ResNet1D-18 dan conformal p
 |---|---|
 | `src/ecgdig/` | Data dan pembagian fold, model, kalibrasi, conformal, evaluasi, statistik post-hoc |
 | `configs/` | Konfigurasi tiap run (`stage3_c0_crop.yaml` adalah model utama) |
-| `scripts/` | Pengunduhan dan verifikasi file PTB-XL |
+| `scripts/` | Pengunduhan dan verifikasi file PTB-XL; `conformal_comparison.py`, perbandingan ClassCover dengan APS, RAPS, clustered conformal, CRC dan RC3P dari logit tersimpan; `conformal_detail.py` (split acak, Wilcoxon, subgrup), `conformal_cost.py` (flag berlebih, ketepatan set, interval bootstrap), `conformal_extra.py` (empat model, kalibrator, subgrup penuh), `conformal_complete.py` (teori Beta, aturan PAC, ukuran kalibrasi) dan `conformal_cell_threshold.py` (kepekaan batas sel dan uji kebermaknaan), semuanya tanpa pelatihan ulang |
 | `tests/` | Pengujian, termasuk pemeriksaan tidak ada kebocoran data antar partisi |
 | `docs/EXPERIMENTS.md` | Rancangan eksperimen E1-E7 dan definisi metode |
 
