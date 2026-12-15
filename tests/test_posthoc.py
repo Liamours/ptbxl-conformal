@@ -22,7 +22,7 @@ from ecgdig.eval.validity import simulate_split_coverage
 from ecgdig.models.conformal import conformal_rank
 from ecgdig.posthoc import S1_METHODS, class_rows, method_sets, run_posthoc
 
-SMOKE = Path(__file__).resolve().parents[1] / "results" / "smoke" / "smoke_c0_crop__local"
+SMOKE = Path(__file__).resolve().parents[3] / "results" / "ptbxl_conformal" / "smoke" / "smoke_c0_crop__local"
 
 
 def test_clopper_pearson_closed_forms() -> None:

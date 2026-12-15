@@ -73,8 +73,8 @@ profiles:
   local:
     raw_dir: data/raw/ptbxl
     cache_dir: data/processed/ptbxl100
-    runs_dir: results/smoke
-    test_access_log: results/smoke/TEST_ACCESS_LOG_smoke.md
+    runs_dir: ../../results/ptbxl_conformal/smoke
+    test_access_log: ../../results/ptbxl_conformal/smoke/TEST_ACCESS_LOG_smoke.md
     device: cuda
   colab:
     raw_dir: "/content/drive/MyDrive/ptb xl/ptb-xl-a-large-publicly-available-electrocardiography-dataset-1.0.3"

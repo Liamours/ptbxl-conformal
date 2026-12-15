@@ -18,7 +18,7 @@ from ecgdig.runlog import ids_digest, read_json
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw" / "ptbxl"
-RUNS = sorted((ROOT / "results" / "runs").glob("*/splits.csv"))
+RUNS = sorted((ROOT.parents[1] / "results" / "ptbxl_conformal" / "runs").glob("*/splits.csv"))
 
 
 def _toy_meta() -> pd.DataFrame:

@@ -9,7 +9,7 @@ import pytest
 
 from ecgdig.viz import FIGURES, MODELS, f, make_all, ni
 
-SMOKE = Path(__file__).resolve().parents[1] / "results" / "smoke"
+SMOKE = Path(__file__).resolve().parents[3] / "results" / "ptbxl_conformal" / "smoke"
 SOURCES = {  # run model di viz ← run smoke lokal yang punya E1–E6
     "main": "smoke_c0_crop__local",
     "base": "smoke_c0_small__local",

@@ -9,8 +9,8 @@ PY=.venv/bin/python
 LOG=logs/rerun_all-$(date +%y%m%d).log
 STATE=logs/state
 mkdir -p "$STATE"
-RUNS=results/runs
-ACCESS=results/TEST_ACCESS_LOG.md
+RUNS=../../results/ptbxl_conformal/runs
+ACCESS=../../results/ptbxl_conformal/TEST_ACCESS_LOG.md
 CONFIGS=(stage3_c0_crop stage3_c0 stage3_c0_small stage3_feat_lr)  # main model first
 
 step() {  # step <name> <command...>
